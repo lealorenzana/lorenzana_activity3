@@ -1,4 +1,3 @@
-/* Reset */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -6,12 +5,10 @@
     font-family: "Comic Sans MS", "Segoe UI", sans-serif;
   }
   
-  /* Page background */
   body {
     background-color: #ffe6f2;
   }
   
-  /* Navigation bar */
   nav {
     background: #ffb6d5;
     padding: 15px;
@@ -19,7 +16,6 @@
     border-radius: 0 0 20px 20px;
   }
   
-  /* Nav links */
   nav a {
     text-decoration: none;
     color: #8b004f;
@@ -36,7 +32,6 @@
     color: white;
   }
   
-  /* Main container */
   div {
     max-width: 600px;
     margin: 40px auto;
@@ -47,20 +42,17 @@
     box-shadow: 0 6px 12px rgba(0,0,0,0.1);
   }
   
-  /* Titles */
   h1, h2 {
     color: #ff4fa3;
     margin-bottom: 15px;
   }
   
-  /* Paragraph */
   p {
     font-size: 22px;
     color: #444;
     margin-top: 10px;
   }
   
-  /* Emoji size */
   p {
     font-size: 30px;
   }
